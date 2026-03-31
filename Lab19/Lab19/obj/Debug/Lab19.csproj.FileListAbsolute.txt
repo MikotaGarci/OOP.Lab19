@@ -1,0 +1,10 @@
+C:\Users\user\source\repos\Lab19\Lab19\obj\Debug\Lab19.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Lab19\Lab19\obj\Debug\Lab19.Form1.resources
+C:\Users\user\source\repos\Lab19\Lab19\obj\Debug\Lab19.Properties.Resources.resources
+C:\Users\user\source\repos\Lab19\Lab19\obj\Debug\Lab19.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Lab19\Lab19\obj\Debug\Lab19.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Lab19\Lab19\bin\Debug\Lab19.exe.config
+C:\Users\user\source\repos\Lab19\Lab19\bin\Debug\Lab19.exe
+C:\Users\user\source\repos\Lab19\Lab19\bin\Debug\Lab19.pdb
+C:\Users\user\source\repos\Lab19\Lab19\obj\Debug\Lab19.exe
+C:\Users\user\source\repos\Lab19\Lab19\obj\Debug\Lab19.pdb
